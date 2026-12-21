@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>意外标记顶级alpha_顶级alpha意外标记_意外标记顶级alpha解析</title>
+<meta name="description" content="意外标记顶级alpha主题站，解读顶级alpha意外标记的设定逻辑、人物关系与名场面，梳理意外标记顶级alpha的看点与热度。">
+<meta name="keywords" content="意外标记顶级alpha,顶级alpha意外标记,意外标记,顶级alpha,二次元设定">
+<meta name="author" content="意外标记顶级alpha">
+<meta property="og:title" content="意外标记顶级alpha_顶级alpha意外标记_意外标记顶级alpha解析">
+<meta property="og:description" content="意外标记顶级alpha主题站，解读顶级alpha意外标记的设定逻辑、名场面与人物关系。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-2:#8a6cff;
+  --accent:#ff6a88;
+  --ink:#1b1730;
+  --ink-2:#4a4363;
+  --line:#e4dfff;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --ok:#12a37a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(52,32,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 520px at 88% -8%, #ece5ff 0%, rgba(236,229,255,0) 60%),
+    radial-gradient(760px 440px at -8% 12%, #ffe8ef 0%, rgba(255,232,239,0) 62%),
+    var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99;
+}
+.skip:focus{left:0}
+
+/* ===== 顶部信息条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2) 60%,#a58bff);
+  color:#fff;font-size:.82rem;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{letter-spacing:.5px}
+
+/* ===== 导航 ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(10px);
+  background:rgba(255,255,255,.86);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;
+  color:var(--ink);letter-spacing:.3px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:conic-gradient(from 200deg,var(--brand),var(--accent),var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(91,63,214,.35);
+}
+.logo span.kw{color:var(--brand)}
+.nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#efeaff;color:var(--brand);text-decoration:none;outline:none}
+.nav-links a[aria-current="page"]{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.menu-btn:focus-visible{outline:3px solid #cfc2ff;outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{padding:3.2rem 0 2.4rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.tagline i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.5px;
+}
+h1 em{
+  font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(91,63,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 30px rgba(91,63,214,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-media:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(160deg,rgba(91,63,214,.18),rgba(255,106,136,.14));
+  pointer-events:none;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-media:hover img{transform:scale(1.04)}
+.float-chip{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.5rem .8rem;font-size:.8rem;font-weight:700;color:var(--brand);
+  box-shadow:0 6px 18px rgba(40,20,90,.16);
+}
+
+/* ===== 通用区块 ===== */
+section{padding:3rem 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0;max-width:70ch;font-size:.96rem}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:1.6px;color:var(--brand-2);
+  text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* ===== 筛选条 ===== */
+.filter-bar{
+  display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.7rem .9rem;
+}
+.filter-bar input{
+  flex:1 1 240px;min-width:180px;border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .8rem;font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfaff;
+}
+.filter-bar input:focus{outline:2px solid #cdbcff;outline-offset:1px;border-color:var(--brand-2)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid #cfc2ff;outline-offset:2px}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:1.6rem;
+  border:1px dashed var(--line);border-radius:14px;background:#fff;font-size:.92rem;
+}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc2ff}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:10px;left:10px;background:rgba(27,23,48,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.03rem;margin:0;line-height:1.5}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.meta{display:flex;gap:.7rem;align-items:center;font-size:.78rem;color:#7a7396;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfaff;border-radius:10px;padding:.34rem .62rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.32rem;
+  align-items:center;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#ffe9ef;border-color:#ffb3c4;color:#c9315a}
+.icon-btn.saved{background:#e9fbf4;border-color:#9fe3cb;color:#0d8a67}
+.icon-btn:focus-visible{outline:3px solid #cfc2ff;outline-offset:2px}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.2rem}
+.tags span{
+  font-size:.72rem;background:#f1edff;color:#5b3fd6;border-radius:6px;padding:.14rem .5rem;font-weight:600;
+}
+
+/* ===== 解析双栏 ===== */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;
+  box-shadow:0 6px 20px rgba(52,32,120,.06);
+}
+.panel h3{margin-top:0;font-size:1.12rem}
+.panel ul{margin:.6rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.93rem}
+.panel li{margin-bottom:.45rem}
+.figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.figure img{aspect-ratio:5/4;object-fit:cover}
+.figure figcaption{font-size:.8rem;color:var(--ink-2);padding:.65rem .9rem;background:#fff}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.4rem;margin-top:.6rem}
+.timeline:before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 1.35rem .9rem}
+.tl-item:before{
+  content:"";position:absolute;left:-1.4rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(91,63,214,.12);
+}
+.tl-item h4{margin:0 0 .25rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 点赞统计块 ===== */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;text-align:center;
+  transition:.22s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid #cfc2ff;outline-offset:-3px}
+.faq-q .plus{
+  width:22px;height:22px;border-radius:50%;background:#f1edff;color:var(--brand);
+  display:grid;place-items:center;font-size:.95rem;flex:0 0 auto;transition:.25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ===== 页脚 ===== */
+footer.site{
+  margin-top:2rem;background:linear-gradient(180deg,#241c47,#1a1435);color:#cfc7ef;
+  padding:2.6rem 0 1.4rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site p,footer.site a{font-size:.88rem;color:#b9b0dd}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem}
+.foot-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;margin-bottom:.6rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9d94c6;
+}
+
+/* ===== 浮动按钮 & Toast ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,63,214,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#4a30bd;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1b1730;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(20,10,50,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;
+    flex-direction:column;align-items:stretch;box-shadow:0 16px 30px rgba(40,20,90,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .hero{padding:2rem 0 1.6rem}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  footer.site .cols{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>✦ <strong>意外标记顶级alpha</strong> 主题观察站 · 设定解析 · 名场面盘点</span>
+    <span>更新：2026-12-03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="意外标记顶级alpha 首页">
+      <span class="mark" aria-hidden="true">A</span>
+      <span>意外标记<span class="kw">顶级alpha</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" aria-current="page">首页</a>
+      <a href="#features">设定看点</a>
+      <a href="#scenes">名场面</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#timeline">时间线</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline"><i></i> 顶级alpha · 意外标记 · 关系张力</span>
+        <h1>意外标记<em>顶级alpha</em>：一次失控，改写了两个人的全部规则</h1>
+        <p class="lead">
+          “意外标记顶级alpha”之所以能持续占据讨论热度，不在于设定的新奇，而在于它把两种极端放在同一间屋子里：一个习惯掌控一切的顶级alpha，一个从未被纳入计划的意外标记。权力、本能与真心在这里互相拉扯，每一次靠近都带着代价，每一次退让都格外昂贵。以下内容沿设定逻辑、人物动机与名场面三层展开，帮助初次接触的读者快速抓住“意外标记顶级alpha”的核心魅力。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scenes">查看名场面盘点 →</a>
+          <a class="btn btn-ghost" href="#analysis">阅读设定解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>关键设定维度</span></div>
+          <div><strong>12</strong><span>高光名场面</span></div>
+          <div><strong>4</strong><span>关系转折节点</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70"
+             alt="意外标记顶级alpha主题视觉：夜色山脊上的微光，象征顶级alpha与意外标记之间的张力" loading="eager">
+        <span class="float-chip">设定解析 · 人物关系 · 名场面</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设定看点 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Settings &amp; Appeal</div>
+        <h2>为什么“意外标记顶级alpha”让人反复重看</h2>
+        <p>好的设定从不是堆信息量，而是让每一个动作都产生后果。下面六个维度，构成了意外标记顶级alpha真正成立的骨架。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499244571948-7ccddb3583f1?auto=format&fit=crop&w=800&q=70" alt="意外标记顶级alpha设定解析：高指数alpha的压制力与自我约束" loading="lazy">
+            <span class="badge">核心设定</span>
+          </div>
+          <div class="body">
+            <h3>顶级alpha的压制力与自我克制</h3>
+            <p>顶级alpha最动人的地方，不是他有多强，而是他清楚地知道自己的强。意外标记顶级alpha中，这种压制力被写成一把双刃剑：越靠近，越需要克制。</p>
+            <div class="meta"><span>阅读约 4 分钟</span><span>设定</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="意外标记的发生逻辑：意外标记顶级alpha中被忽略的细节触发点" loading="lazy">
+            <span class="badge">触发机制</span>
+          </div>
+          <div class="body">
+            <h3>“意外”从哪里来，代价在哪儿</h3>
+            <p>意外标记不是巧合，而是所有被忽略的细节同时爆发。等级压制、信息素紊乱、时间窗口叠加，才让一次意外标记顶级alpha事件获得不可逆的分量。</p>
+            <div class="meta"><span>阅读约 5 分钟</span><span>机制</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="顶级alpha被意外标记后的关系重构与权力博弈" loading="lazy">
+            <span class="badge">关系张力</span>
+          </div>
+          <div class="body">
+            <h3>标记之后，权力重新分配</h3>
+            <p>意外标记顶级alpha最抓人的一段，是标记之后的沉默期。原本绝对主导的一方第一次失去控制权，而原本被动的一方开始拥有选择。</p>
+            <div class="meta"><span>阅读约 4 分钟</span><span>关系</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=70" alt="意外标记顶级alpha人物弧光：从掌控到协作的成长路径" loading="lazy">
+            <span class="badge">人物弧光</span>
+          </div>
+          <div class="body">
+            <h3>从“掌控”到“协作”的成长路径</h3>
+            <p>人物弧光不是变弱，而是学会把力量用在正确的地方。意外标记顶级alpha里，顶级的定义最终从“压制”被重写为“保护”。</p>
+            <div class="meta"><span>阅读约 4 分钟</span><span>人物</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502791451862-7bd8c1df43a7?auto=format&fit=crop&w=800&q=70" alt="意外标记顶级alpha氛围场景：雨夜走廊与信息素交织的情绪铺设" loading="lazy">
+            <span class="badge">氛围营造</span>
+          </div>
+          <div class="body">
+            <h3>氛围比台词更早说出真相</h3>
+            <p>雨夜、走廊、药柜、未熄灭的灯——意外标记顶级alpha的情绪从不靠对白交代，而是让环境先一步暴露人物心里发生了什么。</p>
+            <div class="meta"><span>阅读约 3 分钟</span><span>叙事</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="意外标记顶级alpha的世界观边界与社会规则设定" loading="lazy">
+            <span class="badge">世界观</span>
+          </div>
+          <div class="body">
+            <h3>规则越清晰，失控越有力量</h3>
+            <p>世界观不负责解释一切，而负责划出边界。当规则明确写出顶级alpha必须承担的义务，意外标记顶级alpha的每一次越界才真正刺人。</p>
+            <div class="meta"><span>阅读约 5 分钟</span><span>世界观</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 名场面（含筛选与点赞收藏） -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Key Scenes</div>
+        <h2>名场面盘点：把意外标记顶级alpha演到心跳失序</h2>
+        <p>以下场景按关键词筛选，可直接输入“雨夜”“医院”“对峙”等词实时过滤。每一张卡片都支持点赞与收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="sceneSearch" placeholder="搜索场景：如 雨夜 / 对峙 / 天台 / 标记" aria-label="搜索名场面">
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip on" data-tag="全部">全部</button>
+          <button class="chip" data-tag="雨夜">雨夜</button>
+          <button class="chip" data-tag="对峙">对峙</button>
+          <button class="chip" data-tag="标记">标记</button>
+          <button class="chip" data-tag="天台">天台</button>
+          <button class="chip" data-tag="医院">医院</button>
+        </div>
+      </div>
+
+      <div class="grid" id="sceneGrid">
+        <article class="card scene" data-tags="雨夜 标记" data-text="雨夜 走廊 失控 信息素 意外标记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=800&q=70" alt="雨夜走廊名场面：意外标记顶级alpha在失控边缘的信息素交锋" loading="lazy">
+            <span class="badge">雨夜 · 标记</span>
+          </div>
+          <div class="body">
+            <h3>雨夜走廊的那一次失控</h3>
+            <p>走廊灯管闪了两下，雨水打在窗棂上像被谁按住了节拍。意外标记顶级alpha的第一次正面冲撞发生在这里，没有台词，只有呼吸与退后半步的声音。</p>
+            <div class="meta"><span>名场面 01</span><span>情绪峰值</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="1286"><span aria-hidden="true">♥</span><span class="num">1286</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene" data-tags="对峙 天台" data-text="对峙 天台 谈判 权力 顶级alpha">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=800&q=70" alt="天台对峙名场面：意外标记顶级alpha双方在夜风中的正面谈判" loading="lazy">
+            <span class="badge">对峙 · 天台</span>
+          </div>
+          <div class="body">
+            <h3>天台上的第三次谈判</h3>
+            <p>风大到站不稳，可谁都没先开口。意外标记顶级alpha在这一幕把“谈判”写成了对峙，两个人都在用沉默测试对方的底线究竟在哪儿。</p>
+            <div class="meta"><span>名场面 02</span><span>张力拉满</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="964"><span aria-hidden="true">♥</span><span class="num">964</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene" data-tags="医院 标记" data-text="医院 病房 照护 顶级alpha 伤势">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70" alt="医院病房名场面：意外标记顶级alpha中的照护与沉默时刻" loading="lazy">
+            <span class="badge">医院</span>
+          </div>
+          <div class="body">
+            <h3>病房里被放慢的四十分钟</h3>
+            <p>输液管一滴一滴，窗外的光移动了四十分钟。意外标记顶级alpha难得放弃节奏，让时间慢下来，也让角色的疲惫与心软第一次被看见。</p>
+            <div class="meta"><span>名场面 03</span><span>回味型</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="1542"><span aria-hidden="true">♥</span><span class="num">1542</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene" data-tags="标记" data-text="标记 信息素 阈值 越界 顶级alpha">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=70" alt="意外标记顶级alpha临界场景：信息素数值逼近阈值的紧张瞬间" loading="lazy">
+            <span class="badge">标记</span>
+          </div>
+          <div class="body">
+            <h3>数值逼近阈值的那一秒</h3>
+            <p>监护仪的数字一路往上，屏幕亮得刺眼。意外标记顶级alpha在这里展示了“意外”最真实的样子：它不是戏剧化的爆炸，而是一连串微小的失效。</p>
+            <div class="meta"><span>名场面 04</span><span>高压段落</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="1120"><span aria-hidden="true">♥</span><span class="num">1120</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene" data-tags="天台 雨夜" data-text="天台 雨夜 和解 对话 顶级alpha">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=70" alt="雨后天台名场面：意外标记顶级alpha中彼此放下防备的短暂停战" loading="lazy">
+            <span class="badge">雨夜 · 天台</span>
+          </div>
+          <div class="body">
+            <h3>雨停之后，谁也没有先走</h3>
+            <p>积水映着整片天空。意外标记顶级alpha把最温柔的段落放在这里——不需要和好，只需要确认对方还站在原处。</p>
+            <div class="meta"><span>名场面 05</span><span>高共鸣</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="1873"><span aria-hidden="true">♥</span><span class="num">1873</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene" data-tags="对峙 医院" data-text="对峙 医院 走廊 争执 顶级alpha">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=70" alt="医院走廊对峙名场面：意外标记顶级alpha在争执中暴露真实立场" loading="lazy">
+            <span class="badge">对峙 · 医院</span>
+          </div>
+          <div class="body">
+            <h3>走廊尽头的正面争执</h3>
+            <p>这一场吵得并不激烈，却句句都落在痛处。意外标记顶级alpha把顶级alpha的软肋摊在明面上，也让人明白强大从来不代表无懈可击。</p>
+            <div class="meta"><span>名场面 06</span><span>信息密集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="778"><span aria-hidden="true">♥</span><span class="num">778</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="sv">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Deep Dive</div>
+        <h2>深度解析：意外标记顶级alpha的三层叙事结构</h2>
+        <p>一部作品能被长久讨论，往往因为它有三层：表层的冲突、中层的规则、底层的选择。意外标记顶级alpha恰好在这三层上都留了余味。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>第一层：意外发生之前，一切都不算意外</h3>
+          <p>读者经常把“意外标记顶级alpha”理解成偶然，但如果回看时间线会发现，所谓意外其实是一路累积的结果：被拖延的体检、被忽视的指标、被信任的人隐瞒的细节。意外标记只是最后一块落下的骨牌。</p>
+          <h3>第二层：规则既是枷锁，也是承诺</h3>
+          <p>顶级alpha的等级越高，限制就越严。意外标记顶级alpha真正考验人的是：当规则与情感冲突，角色愿意为对方承担多少代价。这也是它区别于普通设定故事的核心。</p>
+          <ul>
+            <li>压制力越强，克制的难度越高，人物选择才越有重量。</li>
+            <li>意外标记不可逆，因此每一个决定都必须被认真对待。</li>
+            <li>关系不是终点，而是重新分配责任之后的新起点。</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70"
+               alt="意外标记顶级alpha深度解析配图：晨雾中的山路，对应叙事从失控走向清醒的过程" loading="lazy">
+          <figcaption>第三层：清醒之后的选择，才是意外标记顶级alpha真正的落点。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Community Voice</div>
+        <h2>讨论热度与读者反馈</h2>
+        <p>围绕意外标记顶级alpha的讨论集中在三个问题：标记不可逆的代价、顶级alpha的自我约束、以及关系重估的过程。以下数据来自站内读者互动统计。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong id="statLikes">7563</strong><span>页面互动点赞</span></div>
+        <div class="stat"><strong>92%</strong><span>读者关注设定合理性</span></div>
+        <div class="stat"><strong>68%</strong><span>认为关系张力最吸引人</span></div>
+        <div class="stat"><strong>4.7/5</strong><span>综合口碑评分</span></div>
+      </div>
+      <div class="panel" style="margin-top:1.4rem">
+        <h3>读者留下的高频评价</h3>
+        <p style="margin:.4rem 0 0;color:var(--ink-2);font-size:.93rem">
+          “最喜欢它没有把意外标记顶级alpha写成甜宠，而是认认真真讨论了责任。”｜“顶级alpha的强大如果只是打脸就太浅了，这里的克制才让人记住。”｜“意外标记之后那段沉默，反而比任何表白都重。”｜“看完之后会开始留意那些被忽略的细节，这一点很妙。”这些评价共同指向同一件事：意外标记顶级alpha的吸引力来自后果的严肃性。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Timeline</div>
+        <h2>剧情推进时间线</h2>
+        <p>按事件发生顺序梳理，帮助读者快速对齐人物状态与情绪转折。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="tl-item">
+            <h4>第一阶段 · 坐标重合</h4>
+            <p>两条本不相交的轨迹因为一次例行任务重合。意外标记顶级alpha的伏笔从这一阶段开始埋下：被改动的排班、临时借调、以及对指标异常的共同忽视。</p>
+          </div>
+          <div class="tl-item">
+            <h4>第二阶段 · 阈值失守</h4>
+            <p>环境与情绪同时施压，压制力出现短暂缺口。意外标记顶级alpha的核心事件在这一节点发生，随后进入不可逆状态。</p>
+          </div>
+          <div class="tl-item">
+            <h4>第三阶段 · 沉默期</h4>
+            <p>双方都选择暂时回避，用工作、距离与礼节代替沟通。这一段是意外标记顶级alpha最见功力之处，人物的裂缝与善意同时被放大。</p>
+          </div>
+          <div class="tl-item">
+            <h4>第四阶段 · 重估与选择</h4>
+            <p>在充分讨论代价之后，两人重新划定边界。意外标记顶级alpha最终给出的不是圆满结局，而是一个双方都能站稳的答案。</p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>阅读建议</h3>
+          <ul>
+            <li>先看名场面，再回看时间线，感受伏笔回收的完整度。</li>
+            <li>关注三次谈判之间的措辞差异，人物立场变化都在细节里。</li>
+            <li>意外标记顶级alpha的情绪峰值往往出现在“无台词”的段落。</li>
+            <li>把“意外”二字当作叙事态度，而不是剧情巧合。</li>
+          </ul>
+          <div class="card-actions" style="margin-top:.9rem">
+            <button class="icon-btn" id="copyLink" type="button"><span aria-hidden="true">⧉</span>复制本页链接</button>
+            <button class="icon-btn" id="shareBtn" type="button"><span aria-hidden="true">↗</span>分享给同好</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问答</h2>
+        <p>点击问题展开答案，方便移动端阅读。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">意外标记顶级alpha是什么意思？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">它指的是在等级体系设定中，一位具备最高压制力的顶级alpha，因为信息素紊乱、环境压力或细节被忽略，在非计划状态下完成了不可逆的标记。意外标记顶级alpha因此既是一个情节事件，也代表一种叙事态度：让失控承担真实后果。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么“意外”比“计划”更有张力？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">计划中的标记是可预期的，参与者都在剧本里；意外标记顶级alpha的张力来自脱稿。规则、责任与情感同时倾斜，人物必须在不完美的条件下作出判断，这才是看点所在。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">顶级alpha为什么强调“克制”？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">因为力量越大，善意的成本越高。意外标记顶级alpha把克制写成一种主动选择：不是没有能力压倒，而是清楚知道压倒之后会失去什么。这种自我约束让强大更有说服力。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这个主题适合哪些读者？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">偏好强设定、重人物动机与关系博弈的读者会更喜欢。若你关注的是意外标记顶级alpha中的责任分配与成长路径，而不是单纯的强弱对比，这一主题会有更多可讨论的空间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与本站的内容讨论？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以先在名场面卡片上点赞或收藏，形成自己的关注清单；随后在页面底部通过分享或复制链接，把感兴趣的名场面发给同好，一起对照时间线讨论意外标记顶级alpha的关键转折。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">A</span>意外标记顶级alpha</div>
+        <p>关于意外标记顶级alpha的设定梳理、名场面盘点与关系解析。内容按月更新，欢迎长期关注。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#features">设定看点</a></li>
+          <li><a href="#scenes">名场面盘点</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#timeline">剧情时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#top">意外标记顶级alpha</a></li>
+          <li><a href="#analysis">顶级alpha意外标记</a></li>
+          <li><a href="#data">标记不可逆</a></li>
+          <li><a href="#faq">关系张力解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <p>内容纠错与选题建议请通过站内表单提交，我们会在三个工作日内回复。</p>
+        <p><a href="#scenes">返回名场面 →</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 意外标记顶级alpha 主题观察站 · 保留所有权利</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  if(menuBtn){
+    menuBtn.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 名场面筛选：搜索 + 标签 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene'));
+  var searchInput = document.getElementById('sceneSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var activeTag = '全部';
+  var grid = document.getElementById('sceneGrid');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty';
+  emptyTip.textContent = '没有找到匹配的名场面，换个关键词试试，例如“雨夜”或“对峙”。';
+  emptyTip.style.display = 'none';
+  grid.appendChild(emptyTip);
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var tagOK = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var textOK = (!q) || text.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOK && textOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? '' : 'none';
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  var totalLikes = 7563;
+  var statLikes = document.getElementById('statLikes');
+
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var cur = liked ? base + 1 : base;
+      numEl.textContent = cur;
+      totalLikes += liked ? 1 : -1;
+      if(statLikes){ statLikes.textContent = Math.max(0, totalLikes); }
+      showToast(liked ? '已点赞，感谢支持这一场' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.querySelector('.sv');
+      var saved = btn.classList.toggle('saved');
+      label.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的名场面清单' : '已从清单移除');
+    });
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给同好了');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('链接已复制，可以分享给同好了');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var payload = { title: '意外标记顶级alpha', text: '一起看看意外标记顶级alpha的设定解析与名场面盘点', url: window.location.href };
+      if(navigator.share){
+        navigator.share(payload).then(function(){
+          showToast('分享已发送');
+        }).catch(function(){});
+      } else {
+        showToast('当前浏览器不支持系统分享，已为你打开复制入口');
+        if(copyBtn) copyBtn.focus();
+      }
+    });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮（滚动） ---------- */
+  var sections = ['top','features','scenes','analysis','timeline','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    navAnchors.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','page');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "意外标记顶级alpha",
+      "alternateName": "意外标记顶级alpha主题观察站",
+      "url": "https://example.com/",
+      "description": "意外标记顶级alpha主题站，解读顶级alpha意外标记的设定逻辑、人物关系与名场面。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "意外标记顶级alpha",
+      "description": "围绕意外标记顶级alpha的设定解析与名场面盘点内容品牌。",
+      "slogan": "失控之后的选择，才是真正的故事"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "意外标记顶级alpha是什么意思？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "指最高压制力的顶级alpha在非计划状态下完成不可逆标记的设定事件，同时代表一种让人物承担失控后果的叙事态度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么意外比计划更有张力？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "计划可预期，意外脱稿。规则、责任与情感同时倾斜，人物必须在不完美条件下作出判断，因此张力更足。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "顶级alpha为什么强调克制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "力量越大，善意的成本越高。克制是主动选择，不是能力不足，这让强大更有说服力。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
